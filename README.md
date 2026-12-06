@@ -51,3 +51,6 @@ Installation & Running
 
 npm install
 npm run dev
+
+user - http://localhost:5173/login
+admin - http://localhost:5173/admin
